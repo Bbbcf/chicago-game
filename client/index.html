@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no" />
+  <meta name="theme-color" content="#101319" />
+  <title>Chicago: Street Life — Alpha 0.1</title>
+</head>
+<body>
+  <div id="app">
+    <section id="auth" class="panel">
+      <div class="eyebrow">ONLINE OPEN WORLD</div>
+      <h1>CHICAGO<br><span>STREET LIFE</span></h1>
+      <p class="muted">ALPHA 0.1 · THE CITY IS YOURS</p>
+      <input id="email" type="email" placeholder="Email address" autocomplete="email" />
+      <input id="password" type="password" placeholder="Password (8+ characters)" autocomplete="current-password" />
+      <input id="playerName" maxlength="18" placeholder="Character name" />
+      <div class="actions">
+        <button id="login">Log in</button>
+        <button id="register" class="secondary">Create account</button>
+      </div>
+      <p id="authMessage" class="message"></p>
+      <small>Prototype only. Use a test email and password.</small>
+    </section>
+    <canvas id="game"></canvas>
+    <div id="hud" class="hidden">
+      <div class="topbar"><b>CHICAGO <span> / STREET LIFE</span></b><span id="population">CONNECTING…</span></div>
+      <div class="help">WASD MOVE · SHIFT SPRINT · V CAMERA · DRAG TO LOOK</div>
+      <button id="cameraButton" class="camera">CAM: THIRD</button>
+      <div id="chat">
+        <div id="chatLog"></div>
+        <form id="chatForm"><input id="chatInput" maxlength="180" placeholder="Press Enter to chat…" /><button>➤</button></form>
+      </div>
+      <div id="mobileControls">
+        <div id="stick"><div id="stickKnob"></div></div>
+        <button id="mobileCamera">CAM</button>
+      </div>
+    </div>
+  </div>
+  <script type="module" src="/src/main.ts"></script>
+</body>
+</html>
